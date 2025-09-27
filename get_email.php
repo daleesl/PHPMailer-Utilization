@@ -58,8 +58,8 @@
                         <?php
                         // Configuration
                         $mailbox = '{imap.gmail.com:993/imap/ssl}INBOX';
-                        $username = 'daleandrewslee@gmail.com';
-                        $password = 'bkkskqjiievunmkx'; // Use App Password, NOT your Gmail password
+                        $username = 'example@gmail.com';
+                        $password = '------';
 
                         // Connect to mailbox
                         $inbox = imap_open($mailbox, $username, $password) or die('Cannot connect to Gmail: ' . imap_last_error());
